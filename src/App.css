@@ -1,0 +1,85 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+map area {
+  transition: r 0.3s ease; /* Anima l'aumento di dimensione */
+}
+map area:hover {
+  r: 20;
+}
+
+.button {
+  background-color: transparent !important;
+  background-image: url("../public/ButtonHotspot.svg") !important;
+  width: 416px !important;
+  /* Mantiene il rapporto di altezza e larghezza */
+  height: 99px;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  border: none !important;
+  border-radius: 100px !important;
+  margin: 20px !important;
+  font-family: "Inter";
+  transition: background-color 0.7s ease, color 0.7s ease !important;
+  position: relative; /* Aggiunto per evitare overflow */
+  overflow: hidden; /* Aggiunto per evitare overflow del colore di sfondo */
+}
+
+.button:hover {
+  background-color: #9caf88 !important;
+  color: #fff !important; /* Modifica opzionale del colore del testo al passaggio del mouse */
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+}
+@media only screen and (max-width: 767px) {
+  .button {
+    width: 187px !important;
+    height: 56px !important;
+    font-size: 18px !important;
+    background-image: url("../public/MobileButton.svg") !important;
+  }
+  .nomeProdotto {
+    font-size: 24px !important;
+  }
+  .descrizioneProdotto {
+    font-size: 16px !important;
+  }
+}
+/* .slick-list {
+  height: 100% !important;
+} */

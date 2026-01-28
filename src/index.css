@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.containerForImg div > img {
+  width: 100%;
+  height: 100%;
+}
+.containerForImg {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.arrowControl {
+  position: absolute;
+  top: 80%;
+  right: 5%;
+  width: 109px !important;
+  height: 40px !important;
+  display: flex;
+  justify-content: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: "Inter";
+  border-radius: 40px;
+  transition: color 1s ease, background-color 1s ease;
+}
+.responseive-image {
+  width: 100% !important;
+  height: auto;
+}
+.arrowControl:hover {
+  color: white;
+  background-color: #9caf88;
+}
+.carousel-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/* @media only screen and (min-width: 1024px) {
+  .slick-current {
+    width: 100%;
+  }
+  .slick-slider,
+  .slick-list,
+  .slick-track {
+    height: 100%;
+  }
+  .slick-active div {
+    height: 100%;
+  }
+} */
+.slick-slide {
+  height: 100% !important;
+}
+.slick-track {
+  height: 100% !important;
+}
+.ant-carousel {
+  height: 100% !important;
+}
+.slick-list {
+  height: 100% !important;
+}
+.slick-slide:first-of-type div {
+  height: 100%;
+}
